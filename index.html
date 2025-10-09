@@ -301,7 +301,21 @@
             font-size: 1.3rem;
             font-weight: 700;
             color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .product-views {
+            color: var(--text-light);
+            font-size: 0.85rem;
             margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .product-views i {
+            font-size: 0.8rem;
         }
 
         .product-link {
@@ -451,6 +465,10 @@
                 font-size: 1.1rem;
             }
             
+            .product-views {
+                font-size: 0.8rem;
+            }
+            
             .product-link {
                 padding: 0.6rem 1rem;
                 font-size: 0.9rem;
@@ -542,7 +560,7 @@
             const categoryButtons = document.querySelectorAll('.categories button');
             const sectionTitle = document.getElementById('sectionTitle');
             
-            // Sample products for each category - Új termékek hozzáadva
+            // Sample products for each category - Megtekintési számok hozzáadva
             const products = [
                 {
                     name: "DIOR B22 SNEAKERS",
@@ -550,7 +568,8 @@
                     price: "$58.00",
                     image: "b22.webp",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7558717635&ref=2090524",
-                    badge: "LUXURY"
+                    badge: "LUXURY",
+                    views: "2.4K"
                 },
                 {
                     name: "NIKE SHOX SHOES",
@@ -558,7 +577,8 @@
                     price: "$33.15",
                     image: "shox.webp",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7558595523&ref=2090524",
-                    badge: "SPORT"
+                    badge: "SPORT",
+                    views: "1.8K"
                 },
                 {
                     name: "LOUIS VUITTON WOOL HOODIE",
@@ -566,7 +586,8 @@
                     price: "$23.26",
                     image: "lv sweater.jfif",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7560566248&ref=2090524",
-                    badge: "LUXURY"
+                    badge: "LUXURY",
+                    views: "3.2K"
                 },
                 {
                     name: "LANVIN SNEAKERS",
@@ -574,7 +595,8 @@
                     price: "$72.07",
                     image: "lanvin.jpeg",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7560522882&ref=2090524",
-                    badge: "DESIGNER"
+                    badge: "DESIGNER",
+                    views: "1.5K"
                 },
                 {
                     name: "THE NORTH FACE JACKET",
@@ -582,7 +604,8 @@
                     price: "$51.00",
                     image: "the north face jacket.webp",
                     link: "https://m.cnfans.com/product/?shop_type=weidian&id=7345230098&platform=weidian&shoptype=weidian&ref=2090524",
-                    badge: "OUTDOOR"
+                    badge: "OUTDOOR",
+                    views: "4.1K"
                 },
                 {
                     name: "CHROME HEARTS HOODIE",
@@ -590,7 +613,8 @@
                     price: "$31.00",
                     image: "chrome heart.webp",
                     link: "https://m.cnfans.com/product/?shop_type=weidian&id=7355635940&platform=weidian&shoptype=weidian&ref=2090524",
-                    badge: "LUXURY"
+                    badge: "LUXURY",
+                    views: "2.9K"
                 },
                 {
                     name: "RALPH LAUREN SWEATER",
@@ -598,7 +622,8 @@
                     price: "$21.00",
                     image: "ralph sweater.webp",
                     link: "https://m.cnfans.com/product/?shop_type=weidian&id=7268339770&platform=weidian&shoptype=weidian&ref=2090524",
-                    badge: "CLASSIC"
+                    badge: "CLASSIC",
+                    views: "3.7K"
                 },
                 {
                     name: "RALPH LAUREN T-SHIRT",
@@ -606,7 +631,8 @@
                     price: "$16.00",
                     image: "ralph lauren t-shirt.webp",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7349157752&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "CLASSIC"
+                    badge: "CLASSIC",
+                    views: "5.2K"
                 },
                 {
                     name: "BAPE SHIRT",
@@ -614,7 +640,8 @@
                     price: "$15.00",
                     image: "bape shirt.jfif",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7512394496&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "JAPANESE"
+                    badge: "JAPANESE",
+                    views: "2.1K"
                 },
                 {
                     name: "GALLERY DEPT JEANS",
@@ -622,7 +649,8 @@
                     price: "$32.00",
                     image: "gallery dept jeans.webp",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7518842164&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "DESIGNER"
+                    badge: "DESIGNER",
+                    views: "1.9K"
                 },
                 {
                     name: "AMIRI JEANS",
@@ -630,7 +658,8 @@
                     price: "$41.00",
                     image: "amiri jeans.jpg",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7508347168&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "DESIGNER"
+                    badge: "DESIGNER",
+                    views: "3.4K"
                 },
                 {
                     name: "PURPLE JEANS",
@@ -638,7 +667,8 @@
                     price: "$41.00",
                     image: "purple jeans.jpg",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7508626056&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "TRENDING"
+                    badge: "TRENDING",
+                    views: "2.6K"
                 },
                 {
                     name: "BALENCIAGA TRACK SNEAKERS",
@@ -646,7 +676,8 @@
                     price: "$77.00",
                     image: "balenciaga track.webp",
                     link: "https://cnfans.com/product/?shop_type=ali_1688&id=863876258121&platform=ALI_1688&shoptype=ALI_1688&ref=2090524",
-                    badge: "LUXURY"
+                    badge: "LUXURY",
+                    views: "4.8K"
                 },
                 {
                     name: "DENIM TEARS HOODIE",
@@ -654,7 +685,8 @@
                     price: "$15.00",
                     image: "denim tears hoodie.webp",
                     link: "https://cnfans.com/product/?shop_type=ali_1688&id=898922176273&platform=ALI_1688&shoptype=ALI_1688&ref=2090524",
-                    badge: "TRENDING"
+                    badge: "TRENDING",
+                    views: "6.3K"
                 },
                 {
                     name: "DENIM TEARS T-SHIRT",
@@ -662,7 +694,8 @@
                     price: "$7.00",
                     image: "denim tears shirt.jfif",
                     link: "https://cnfans.com/product/?shop_type=ali_1688&id=898922176273&platform=ALI_1688&shoptype=ALI_1688&ref=2090524",
-                    badge: "NEW"
+                    badge: "NEW",
+                    views: "8.1K"
                 },
                 {
                     name: "DENIM TEARS SHORTS",
@@ -670,7 +703,8 @@
                     price: "$10.00",
                     image: "denim tears short.webp",
                     link: "https://cnfans.com/product/?shop_type=ali_1688&id=775208243943&platform=ALI_1688&shoptype=ALI_1688&ref=2090524",
-                    badge: "SUMMER"
+                    badge: "SUMMER",
+                    views: "3.9K"
                 },
                 {
                     name: "ESSENTIALS SHORTS",
@@ -678,7 +712,8 @@
                     price: "$14.00",
                     image: "essentials short.webp",
                     link: "https://cnfans.com/product/?shop_type=ali_1688&id=775208243943&platform=ALI_1688&shoptype=ALI_1688&ref=2090524",
-                    badge: "POPULAR"
+                    badge: "POPULAR",
+                    views: "5.7K"
                 },
                 {
                     name: "BURBERRY PUFFER JACKET",
@@ -686,7 +721,8 @@
                     price: "$46.00",
                     image: "burberry puffer.webp",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7495454039&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "LUXURY"
+                    badge: "LUXURY",
+                    views: "2.8K"
                 },
                 {
                     name: "RALPH LAUREN ZIPPER HOODIE",
@@ -694,7 +730,8 @@
                     price: "$31.00",
                     image: "ralph lauren zipper.jpg",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7287398614&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "CLASSIC"
+                    badge: "CLASSIC",
+                    views: "4.3K"
                 },
                 {
                     name: "DIOR B30 SNEAKERS",
@@ -702,7 +739,8 @@
                     price: "$90.00",
                     image: "dior b30.avif",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7234587290&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "LUXURY"
+                    badge: "LUXURY",
+                    views: "3.6K"
                 },
                 {
                     name: "STUSSY T-SHIRT",
@@ -710,7 +748,8 @@
                     price: "$14.00",
                     image: "stussy tee.webp",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7360864167&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "NEW"
+                    badge: "NEW",
+                    views: "7.2K"
                 },
                 {
                     name: "ESSENTIALS HOODIE",
@@ -718,7 +757,8 @@
                     price: "$22.00",
                     image: "essentials hoodie.webp",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7450594219&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "POPULAR"
+                    badge: "POPULAR",
+                    views: "9.4K"
                 },
                 {
                     name: "LV SKATE SNEAKERS",
@@ -726,7 +766,8 @@
                     price: "$112.00",
                     image: "lv skate.avif",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7413786532&platform=WEIDIAN&shoptype=WEIDIAN&ref=2090524",
-                    badge: "LUXURY"
+                    badge: "LUXURY",
+                    views: "2.3K"
                 },
                 {
                     name: "MOOSE KNUCKLES JACKET",
@@ -734,7 +775,8 @@
                     price: "$73.66",
                     image: "moose knukles.jpg",
                     link: "https://cnfans.com/product/?shop_type=ali_1688&id=692090092934&platform=ALI_1688&shoptype=ALI_1688&ref=2090524",
-                    badge: "PREMIUM"
+                    badge: "PREMIUM",
+                    views: "1.7K"
                 },
                 {
                     name: "STUSSY BASIC T-SHIRT",
@@ -742,7 +784,8 @@
                     price: "$14.26",
                     image: "stussy.jpg",
                     link: "https://cnfans.com/product/?shop_type=weidian&id=7482234805&ref=2090524",
-                    badge: "BESTSELLER"
+                    badge: "BESTSELLER",
+                    views: "10.2K"
                 },
                 {
                     name: "AMI SWEATER",
@@ -750,7 +793,8 @@
                     price: "$11.53",
                     image: "ami sweater.jfif",
                     link: "https://cnfans.com/product/?shop_type=ali_1688&id=935000390973&platform=ALI_1688&shoptype=ALI_1688&ref=2090524",
-                    badge: "TRENDING"
+                    badge: "TRENDING",
+                    views: "4.5K"
                 }
             ];
 
@@ -783,6 +827,10 @@
                         <div class="product-info">
                             <h3>${product.name}</h3>
                             <div class="product-price">${product.price}</div>
+                            <div class="product-views">
+                                <i class="fas fa-eye"></i>
+                                ${product.views} views
+                            </div>
                             <a href="${product.link}" class="product-link" target="_blank">
                                 BUY NOW <i class="fas fa-shopping-cart"></i>
                             </a>
